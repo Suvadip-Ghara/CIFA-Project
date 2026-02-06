@@ -10,154 +10,140 @@
 </head>
 <body>
     <header>
-        <div class="logo">
-            <img src="CIFA Logo.png" alt="CIFA Logo" class="cifa-logo">
-            <h1>CABPCIFASM<sup>db</sup></h1>
+        <div class="header-content">
+            <div class="logo">
+                <img src="CIFA Logo.png" alt="CIFA Logo">
+                <div class="logo-text">
+                    <h1>CABPCIFASM<sup>db</sup></h1>
+                </div>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="deg.html">DEG</a></li>
+                    <li><a href="datasets.html">Datasets</a></li>
+                    <li><a href="functional.html">Search</a></li>
+                    <li><a href="pathway.html">Pathway</a></li>
+                    <li><a href="registration.html" class="nav-register">Registration</a></li>
+                </ul>
+            </nav>
         </div>
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#deg">DEG</a></li>
-                <li><a href="#datasets">Datasets</a></li>
-                <li><a href="#functional">Functional Search</a></li>
-                <li><a href="#pathway">Pathway</a></li>
-                <li><a href="#portfolio">Portfolio</a></li>
-                <li><a href="#registration" class="register-btn">Registration</a></li>
-            </ul>
-        </nav>
     </header>
 
     <main>
-        <section id="hero">
-            <div class="hero-content">
-                <h1>Cabin Project CIFA Channa striata Omics database</h1>
-                <p>The CABIN Project – CIFA Channa Striata Omics Database is a comprehensive multi-omics resource integrating transcriptomics, metabolomics, and metagenomics data of Channa striata, focusing on genes associated with growth, reproduction, and disease resistance. It provides differential gene expression profiles, metabolic pathways, and gut microbiome composition to enhance understanding of physiological functions and health management in murrel. This database serves as a valuable tool for researchers and aquaculture scientists, facilitating genetic improvement, nutrigenomics applications, and disease management strategies in Channa striata aquaculture.</p>
-            </div>
-            <div class="hero-image">
-                <img src="hero.png" alt="Hero Image">
-                <img src="murrel-fish.jpg" alt="Murrel Fish">
-            </div>
-        </section>
-
-        <section id="about-species">
-            <div class="content-wrapper">
-                <div class="image-container">
-                    <img src="murrel-habitat.jpg" alt="Murrel in natural habitat">
+        <section class="hero">
+            <div class="container hero-wrapper">
+                <div class="hero-text">
+                    <h1>Murrel Multi-Omics Annotation Hub</h1>
+                    <p>A comprehensive resource integrating transcriptomics, metabolomics, and metagenomics data of <i>Channa striata</i>. Discover genes associated with growth, reproduction, and disease resistance.</p>
+                    <div class="hero-buttons">
+                        <a href="functional.html" class="btn btn-primary"><i class="fas fa-search"></i>&nbsp; Search Genes</a>
+                        <a href="about.html" class="btn btn-outline">Learn More</a>
+                    </div>
                 </div>
-                <div class="text-content">
-                    <h2>About the Species</h2>
-                    <p>Murrel (Channa species) is among the most important freshwater fish species in Asia. Known for its high nutritional value and medicinal properties, this species has significant economic importance in aquaculture. The database provides comprehensive genomic information to support research and development in murrel fish breeding and conservation.</p>
+                <div class="hero-image">
+                    <img src="murrel-fish.jpg" alt="Murrel Fish">
                 </div>
             </div>
         </section>
 
-        <section id="about-db">
-            <div class="content-wrapper">
-                <div class="text-content">
-                    <h2>About Cabin Project CIFA Channa striata Omics database</h2>
-                    <p>Cloud-Based Murrel Gene Annotation Hub (CMGAH) is a repository of transcriptome data of murrel species. The database contains various information for transcriptome sequence, differentially expressed genes of various tissues under varying conditions. This database is based on cloud architecture, developed in ASP.NET MVC and SQL SERVER.</p>
+        <section class="section">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Database Features</h2>
+                    <p>Explore the comprehensive tools and datasets available in CMGAH</p>
                 </div>
-                <div class="image-container">
-                    <img src="database-architecture.jpg" alt="Database Architecture">
-                </div>
-            </div>
-        </section>
-
-        <section id="features">
-            <h2>FEATURES</h2>
-            <h3>Major components of CMGAH</h3>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <h4>Productive</h4>
-                    <p>Comprehensive analysis of genes associated with growth, metabolism, and production-related traits in Channa striata, providing valuable insights for aquaculture enhancement.</p>
-                </div>
-                <div class="feature-card">
-                    <h4>Reproductive</h4>
-                    <p>Detailed information about genes involved in reproductive processes, gonadal development, and breeding-related characteristics of murrel species.</p>
-                </div>
-                <div class="feature-card">
-                    <h4>Disease associated genes</h4>
-                    <p>Collection of genes related to immune response, disease resistance, and pathogen interactions, supporting health management in murrel aquaculture.</p>
-                </div>
-                <div class="feature-card">
-                    <h4>Omics datasets of Murrel</h4>
-                    <p>Integrated multi-omics data including transcriptomics, metabolomics, and metagenomics information, providing a holistic view of murrel biology.</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="message">
-            <div class="content-wrapper">
-                <h2>Message of Principal Investigator</h2>
-                <div class="message-content">
-                    <p>The Cloud-Based Murrel Gene Annotation Hub (CMGAH) was conceptualized upon completion of the transcriptome sequencing with the aim of developing the resource database of cloud-based architecture. The database provides accurate and integrated gene related information. The database was developed with the view to provide information about most comprehensive part of the genome. The database contains various information for transcriptome sequence, functional annotation, microsatellite markers, DEGs and pathway information. The database is freely available resource provides researchers/scientists a portal to search, browse and query data to facilitate functional and applied OMICS studies in Murrel species.</p>
-                    <div class="signature">
-                        <img src="signature.png" alt="Signature">
-                        <p>- Dr. Principal Investigator</p>
+                <div class="features-grid">
+                    <div class="card">
+                        <div class="card-icon"><i class="fas fa-dna"></i></div>
+                        <h3>DEG Analysis</h3>
+                        <p>Explore differentially expressed genes across various tissues and conditions. Visualize LogFC and P-values.</p>
+                        <a href="deg.html" class="card-link">Explore Data <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon"><i class="fas fa-database"></i></div>
+                        <h3>Omics Datasets</h3>
+                        <p>Access integrated transcriptomics, metabolomics, and metagenomics datasets for Murrel species.</p>
+                        <a href="datasets.html" class="card-link">View Datasets <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon"><i class="fas fa-project-diagram"></i></div>
+                        <h3>Pathway Analysis</h3>
+                        <p>Detailed information about metabolic pathways, gonadal development, and breeding characteristics.</p>
+                        <a href="pathway.html" class="card-link">View Pathways <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon"><i class="fas fa-search"></i></div>
+                        <h3>Functional Search</h3>
+                        <p>Search for specific genes, GO terms, or annotations to find relevant biological information.</p>
+                        <a href="functional.html" class="card-link">Start Searching <i class="fas fa-arrow-right"></i></a>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="contact">
-            <h2>Contact us to get started</h2>
-            <div class="contact-grid">
-                <div class="contact-info">
-                    <h3>Location:</h3>
-                    <p>ICAR-Central Institute of Freshwater Aquaculture, Kausalyaganga, Bhubaneswar</p>
-                    <h3>Email:</h3>
-                    <p>contact@cmgah.org</p>
+        <section class="section" style="background-color: white;">
+            <div class="container">
+                <div class="section-title">
+                    <h2>About The Project</h2>
+                    <p>Advancing aquaculture through genomic research</p>
                 </div>
-                <div class="map">
-                    <iframe src="https://www.google.com/maps/embed?pb=YOUR_MAP_EMBED_CODE" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                <div style="display: flex; gap: 3rem; align-items: center; flex-wrap: wrap;">
+                    <div style="flex: 1; min-width: 300px;">
+                        <img src="database-architecture.jpg" alt="Database Architecture" style="width: 100%; border-radius: 8px; box-shadow: var(--shadow-md);">
+                    </div>
+                    <div style="flex: 1; min-width: 300px;">
+                        <h3 style="margin-bottom: 1rem; color: var(--primary-color);">Cloud-Based Murrel Gene Annotation Hub</h3>
+                        <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
+                            The CABIN Project – CIFA Channa Striata Omics Database is a pivotal resource for researchers and aquaculture scientists.
+                            It focuses on genetic improvement, nutrigenomics applications, and disease management strategies.
+                        </p>
+                        <ul style="color: var(--text-secondary); margin-bottom: 2rem;">
+                            <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--secondary-color); margin-right: 0.5rem;"></i> Growth & Metabolism Genes</li>
+                            <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--secondary-color); margin-right: 0.5rem;"></i> Reproductive Physiology</li>
+                            <li style="margin-bottom: 0.5rem;"><i class="fas fa-check" style="color: var(--secondary-color); margin-right: 0.5rem;"></i> Disease Resistance Markers</li>
+                        </ul>
+                        <a href="about.html" class="btn btn-outline">Read Full Details</a>
+                    </div>
                 </div>
             </div>
         </section>
-
-        <!-- Continue with other sections -->
     </main>
 
     <footer>
-        <div class="footer-content">
-            <div class="footer-section">
-                <h3>CABPCIFASM db</h3>
-                <p>A comprehensive database for transcriptome analysis and gene expression studies in murrel fish species.</p>
-            </div>
-            <div class="footer-section">
-                <h3>Useful Links</h3>
-                <ul>
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#privacy-policy">Privacy Policy</a></li>
-                    <li><a href="#contact-us">Contact Us</a></li>
-                    <li><a href="#team">Team</a></li>
-                </ul>
-            </div>
-            <div class="footer-section">
-                <h3>Our Services</h3>
-                <ul>
-                    <li><a href="#deg">DEG</a></li>
-                    <li><a href="#ssr">SSR</a></li>
-                    <li><a href="#functional-search">Functional Search</a></li>
-                    <li><a href="#pathway-search">Pathway Search</a></li>
-                </ul>
-            </div>
-            <div class="footer-section">
-                <h3>Our Social Networks</h3>
-                <div class="social-links">
-                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
-                    <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
-                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
-                    <a href="#" class="social-icon"><i class="fab fa-skype"></i></a>
-                    <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>CABPCIFASM db</h3>
+                    <p style="color: #94a3b8; line-height: 1.6;">A comprehensive database for transcriptome analysis and gene expression studies in murrel fish species, developed by ICAR-CIFA.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Project</a></li>
+                        <li><a href="deg.html">DEG Analysis</a></li>
+                        <li><a href="datasets.html">Datasets</a></li>
+                        <li><a href="registration.html">Registration</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt" style="width: 20px;"></i> ICAR-CIFA, Kausalyaganga</li>
+                        <li><i class="fas fa-envelope" style="width: 20px;"></i> contact@cmgah.org</li>
+                    </ul>
+                    <div style="margin-top: 1.5rem; display: flex; gap: 1rem;">
+                        <a href="#"><i class="fab fa-twitter fa-lg"></i></a>
+                        <a href="#"><i class="fab fa-facebook fa-lg"></i></a>
+                        <a href="#"><i class="fab fa-linkedin fa-lg"></i></a>
+                    </div>
                 </div>
             </div>
-        </div>
-        <div class="footer-bottom">
-            <p>Copyright © 2025. CABPCIFASM db</p>
-            <p>Designed & Created by <a href="#">National Informatics Centre</a> | <img src="nic-logo.png" alt="NIC Logo" height="15"></p>
+            <div class="footer-bottom">
+                <p>Copyright © 2025 CABPCIFASM db. Designed by NIC.</p>
+            </div>
         </div>
     </footer>
 

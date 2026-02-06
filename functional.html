@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functional Search - CMGAH Database</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <a href="index.html" class="logo" style="text-decoration: none;">
+                    <img src="CIFA Logo.png" alt="CIFA Logo">
+                    <div class="logo-text">
+                        <h1>CABPCIFASM<sup>db</sup></h1>
+                    </div>
+                </a>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="deg.html">DEG</a></li>
+                    <li><a href="datasets.html">Datasets</a></li>
+                    <li><a href="functional.html" class="active">Search</a></li>
+                    <li><a href="pathway.html">Pathway</a></li>
+                    <li><a href="registration.html" class="nav-register">Registration</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-container">
+        <div class="container">
+            <div class="section-title">
+                <h2>Functional Annotation Search</h2>
+                <p>Search for genes by ID, name, or Gene Ontology (GO) terms</p>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="search-bar-container">
+                <div class="search-input-wrapper">
+                    <label class="form-label">Search Query</label>
+                    <div style="position: relative;">
+                        <input type="text" id="funcSearchInput" class="form-control" placeholder="Enter Gene ID (e.g., LOC100), GO Term (e.g., GO:0008150), or Keyword..." style="padding-left: 2.5rem;">
+                        <i class="fas fa-search" style="position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); color: var(--text-secondary);"></i>
+                    </div>
+                </div>
+                <button id="funcSearchBtn" class="btn btn-primary" style="height: 48px;">Search</button>
+            </div>
+
+            <!-- Results Table -->
+            <div class="table-container">
+                <table class="data-table" id="funcTable">
+                    <thead>
+                        <tr>
+                            <th>Gene ID</th>
+                            <th>Gene Name</th>
+                            <th>Description</th>
+                            <th>GO Terms</th>
+                            <th>KEGG Pathway</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="funcTableBody">
+                        <!-- Data will be populated by JS -->
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="pagination" id="funcPagination">
+                <!-- Pagination -->
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>CABPCIFASM db</h3>
+                    <p style="color: #94a3b8; line-height: 1.6;">A comprehensive database for transcriptome analysis and gene expression studies in murrel fish species.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Project</a></li>
+                        <li><a href="deg.html">DEG Analysis</a></li>
+                        <li><a href="datasets.html">Datasets</a></li>
+                        <li><a href="registration.html">Registration</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt" style="width: 20px;"></i> ICAR-CIFA, Bhubaneswar</li>
+                        <li><i class="fas fa-envelope" style="width: 20px;"></i> contact@cmgah.org</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright © 2025 CABPCIFASM db. Designed by NIC.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
