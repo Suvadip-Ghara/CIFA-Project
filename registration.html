@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration - CMGAH Database</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <a href="index.html" class="logo" style="text-decoration: none;">
+                    <img src="CIFA Logo.png" alt="CIFA Logo">
+                    <div class="logo-text">
+                        <h1>CABPCIFASM<sup>db</sup></h1>
+                    </div>
+                </a>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="deg.html">DEG</a></li>
+                    <li><a href="datasets.html">Datasets</a></li>
+                    <li><a href="functional.html">Search</a></li>
+                    <li><a href="pathway.html">Pathway</a></li>
+                    <li><a href="registration.html" class="nav-register active">Registration</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-container">
+        <section class="section" style="padding-top: 2rem;">
+            <div class="container" style="max-width: 800px;">
+                <div class="section-title">
+                    <h2>Researcher Registration</h2>
+                    <p>Join the community to access advanced datasets and tools</p>
+                </div>
+
+                <div style="background: white; padding: 3rem; border-radius: 8px; box-shadow: var(--shadow-md); border: 1px solid var(--border-color);">
+                    <form id="registrationForm" onsubmit="event.preventDefault(); alert('Registration successful! (This is a demo)');">
+                        <div class="form-group">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" class="form-control" placeholder="Dr. Jane Doe" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" class="form-control" placeholder="jane.doe@university.edu" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Institution / Organization</label>
+                            <input type="text" class="form-control" placeholder="University of Science" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">Research Interest</label>
+                            <select class="form-control">
+                                <option>Select Area of Interest...</option>
+                                <option>Genomics</option>
+                                <option>Transcriptomics</option>
+                                <option>Metabolomics</option>
+                                <option>Aquaculture Management</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                            <div class="form-group">
+                                <label class="form-label">Password</label>
+                                <input type="password" class="form-control" placeholder="••••••••" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Confirm Password</label>
+                                <input type="password" class="form-control" placeholder="••••••••" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.9rem; color: var(--text-secondary);">
+                                <input type="checkbox" required> I agree to the Terms of Use and Data Privacy Policy
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Create Account</button>
+                    </form>
+
+                    <div style="margin-top: 2rem; text-align: center; font-size: 0.9rem; color: var(--text-secondary);">
+                        Already have an account? <a href="#" style="color: var(--secondary-color); font-weight: 600;">Sign In</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>CABPCIFASM db</h3>
+                    <p style="color: #94a3b8; line-height: 1.6;">A comprehensive database for transcriptome analysis and gene expression studies in murrel fish species.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Project</a></li>
+                        <li><a href="deg.html">DEG Analysis</a></li>
+                        <li><a href="datasets.html">Datasets</a></li>
+                        <li><a href="registration.html">Registration</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt" style="width: 20px;"></i> ICAR-CIFA, Bhubaneswar</li>
+                        <li><i class="fas fa-envelope" style="width: 20px;"></i> contact@cmgah.org</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright © 2025 CABPCIFASM db. Designed by NIC.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pathway Analysis - CMGAH Database</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <a href="index.html" class="logo" style="text-decoration: none;">
+                    <img src="CIFA Logo.png" alt="CIFA Logo">
+                    <div class="logo-text">
+                        <h1>CABPCIFASM<sup>db</sup></h1>
+                    </div>
+                </a>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="deg.html">DEG</a></li>
+                    <li><a href="datasets.html">Datasets</a></li>
+                    <li><a href="functional.html">Search</a></li>
+                    <li><a href="pathway.html" class="active">Pathway</a></li>
+                    <li><a href="registration.html" class="nav-register">Registration</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-container">
+        <div class="container">
+            <div class="section-title">
+                <h2>Pathway Analysis</h2>
+                <p>Explore metabolic and signaling pathways in Channa striata</p>
+            </div>
+
+            <!-- Search -->
+            <div class="search-bar-container" style="max-width: 800px; margin-left: auto; margin-right: auto;">
+                <div class="search-input-wrapper">
+                    <input type="text" id="pathwaySearchInput" class="form-control" placeholder="Search Pathways (e.g., Glycolysis, Immune System)...">
+                </div>
+            </div>
+
+            <!-- Pathway Grid -->
+            <div class="features-grid" id="pathwayGrid">
+                <!-- Data will be populated by JS -->
+            </div>
+
+            <div class="pagination" id="pathwayPagination"></div>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>CABPCIFASM db</h3>
+                    <p style="color: #94a3b8; line-height: 1.6;">A comprehensive database for transcriptome analysis and gene expression studies in murrel fish species.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Project</a></li>
+                        <li><a href="deg.html">DEG Analysis</a></li>
+                        <li><a href="datasets.html">Datasets</a></li>
+                        <li><a href="registration.html">Registration</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt" style="width: 20px;"></i> ICAR-CIFA, Bhubaneswar</li>
+                        <li><i class="fas fa-envelope" style="width: 20px;"></i> contact@cmgah.org</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright © 2025 CABPCIFASM db. Designed by NIC.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
